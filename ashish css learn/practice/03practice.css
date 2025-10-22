@@ -1,0 +1,57 @@
+body{
+  font-family: poppins, sans-serif;
+  
+}
+.container{
+  margin: 60px auto;
+  box-shadow: 10px 10px 10px 10px;
+  width: 500px;
+}
+.food{
+  position: relative;
+}
+.food-img{
+  box-sizing: border-box;
+  padding: 20px;
+  width: 100%;
+  border-radius:44px ;
+}
+.promoted{
+  color: white;
+  position: absolute;
+  margin: 35px;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 5px;
+}
+.offer{
+    position: absolute;
+    bottom:60px;
+    left: 20px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    padding: 5px;
+}
+.time{
+  position: absolute;
+  right: 30px;
+  bottom:60px;
+  background-color: #fff;
+  color: black;
+  padding: 5px;
+  border-radius: 5px;
+}
+.safety {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bottom{
+  display: flex;
+  align-items: center;
+}
+.bottom-img{
+  height: 44px;
+}

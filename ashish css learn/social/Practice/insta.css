@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+}
+
+  .heade{
+    width: 800px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo{
+    height: 26px;
+  }
+  .btn{
+    padding: 10px;
+    border: none;
+    background-color: beige;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .story-container{
+    width: 960px;
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .story{
+    text-align: center;
+  }
+  .storty-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .name{
+    font-size: 14px;
+  }
+
+  .container{
+     display: flex;
+     width: 960px;
+     gap: 40px;
+     margin: 60px auto;
+  }
+  .feeds{
+    width:560px;
+    border: 1px solid black;
+    height: 800px;
+  }
+  .sidebar{
+    width:400px;
+    border: 1px solid black;
+    height: 800px;
+  }

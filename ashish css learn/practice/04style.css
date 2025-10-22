@@ -1,0 +1,75 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4; /* Light background */
+}
+
+.restaurant-card {
+  width: 350px; /* Adjust as needed */
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* For image clipping */
+}
+
+.image-container {
+  width: 100%;
+  height: 200px; /* Adjust as needed */
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details {
+  padding: 16px;
+}
+
+.offer {
+  background-color: #ffe6e6; /* Light red background for offer */
+  color: #cc0000; /* Dark red text for offer */
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.info h3 {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+.info p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.safety {
+  display: flex;
+  align-items: center;
+}
+
+.safety img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.delivery-time {
+  background-color: #eee; /* Light gray background for time */
+  padding: 4px 8px;
+  border-radius: 4px;
+}
